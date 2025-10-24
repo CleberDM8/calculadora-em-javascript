@@ -1,0 +1,46 @@
+@charset "UTF-8";
+
+body{
+    background-color: grey;
+    text-align: center;
+
+}
+main{
+    background-color: rgb(166, 238, 132);
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: center;
+    align-items: center;
+}
+
+div.calculadora{
+    background-color: antiquewhite;
+    border-radius: 10px;
+    height: 400px;
+    width: 500px;
+    
+}
+div.tela{
+    background-color: rgb(152, 152, 245);
+    height: 50px;
+    margin: 10px;
+    
+    padding-right: 10px;
+    border-radius: 10px;
+    text-align: right;
+    line-height: 45px;
+    
+}
+button.botao{
+    margin: 5px 0px 5px 5px ;
+    width: 115px;
+    height: 50px;
+    border-radius: 10px;
+}
+button#bigual{
+    width: 239px;
+    height: 50px;
+
+}
